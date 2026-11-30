@@ -1,10 +1,10 @@
-name: "Freund*innen"
+name: 'Freund*innen'
 icon: image
 preview: fields
 wysiwyg: true
 fields:
   backers:
-    label: "Freund*innen"
+    label: 'Freund*innen'
     type: structure
     columns:
       title: true

@@ -16,7 +16,7 @@ status:
     text: Der Beitrag ist online und im Blog aufgeführt.
 
 options:
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'
 
 tabs:
   content:

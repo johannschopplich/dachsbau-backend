@@ -7,7 +7,7 @@ status:
   listed: true
 
 options:
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'
 
 tabs:
   content:
