@@ -17,7 +17,7 @@ The project doubled as a prototype: there was no best-practice solution for runn
 
 ## How It's Built
 
-- [Kirby 5](https://getkirby.com) – flat-file CMS, running pure headless (the only template redirects to the Panel)
+- [Kirby 6](https://getkirby.com) – flat-file CMS, running pure headless (the only template redirects to the Panel)
 - [Kirby Headless](https://github.com/johannschopplich/kirby-headless) – bearer-token authentication, KQL endpoint, CORS
 - [Cacao Kit Backend](https://github.com/johannschopplich/cacao-kit-backend) as the base – block-first content modeling
 
