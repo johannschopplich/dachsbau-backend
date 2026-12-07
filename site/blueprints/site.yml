@@ -32,7 +32,7 @@ tabs:
             fields:
               footer:
                 label: Fußzeile
-                type: pages
+                type: pagepicker
 
   seo:
     label: SEO

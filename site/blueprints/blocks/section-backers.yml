@@ -25,7 +25,7 @@ fields:
         inline: true
       logo:
         label: Logo
-        type: files
+        type: filepicker
         multiple: false
         query: model.files.template("image")
         uploads:

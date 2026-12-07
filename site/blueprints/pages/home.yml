@@ -20,7 +20,7 @@ tabs:
             type: text
           heroImage:
             label: Einstiegsbild
-            type: files
+            type: filepicker
             multiple: false
             query: model.files.template("image")
             uploads:
