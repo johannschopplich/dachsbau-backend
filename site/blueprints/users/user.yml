@@ -8,7 +8,7 @@ description:
 
 permissions:
   access:
-    settings: false
+    system: false
     users: false
   user:
     changeRole: false
